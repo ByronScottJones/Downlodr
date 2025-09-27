@@ -31,7 +31,7 @@
     "@typescript-eslint/parser": "^5.0.0",
     "autoprefixer": "^10.4.20",
     "dmg-builder": "24.13.3",
-    "electron": "33.3.1",
+    "electron": "35.7.5",
     "electron-builder-squirrel-windows": "24.13.3",
     "electron-forge-maker-nsis": "^26.0.12",
     "eslint": "^8.0.1",
@@ -43,7 +43,7 @@
     "tailwindcss": "^3.4.17",
     "ts-node": "^10.0.0",
     "typescript": "~4.5.4",
-    "vite": "^5.0.12"
+    "vite": "^5.4.20"
   },
   "keywords": [],
   "author": {
@@ -68,7 +68,7 @@
     "@tanstack/react-query": "^4.36.1",
     "@types/yauzl": "^2.10.3",
     "@vitejs/plugin-react": "^4.3.4",
-    "axios": "^1.8.4",
+    "axios": "^1.12.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
